@@ -1,0 +1,14 @@
+---
+description: Always work on the main branch — never create a new branch
+alwaysApply: true
+---
+
+# Always work on main — never create a branch
+
+- Always work on the `main` branch. Do not create any new branch — no feature/fix/chore branches, no `git checkout -b`, no `git switch -c`, and no branch-creating worktrees/subagents.
+- Before editing or committing, check the current branch (`git branch --show-current`).
+  - If you are not on `main` and the working tree is clean, switch to `main` first (`git switch main`).
+  - If the tree is dirty or unfinished work lives on another branch, do not switch, stash, or discard anything — stop and tell the user, and let them decide.
+- Commit and push directly to `main` (when the user asks you to commit/push). Do not open a PR from a new branch. If pushing to `main` is rejected (e.g. protection rules), report it instead of creating a branch.
+- Exception — repos whose default branch is `master` (no `main` exists, remote HEAD points to `master`): stay on `master`. Do not create or rename a branch to `main` unless the user explicitly asks.
+- The only exception to this rule is when the user explicitly asks to create/use a branch in that task (e.g. "create a branch", "work on a PR branch"). An explicit instruction overrides this rule for that task only.
