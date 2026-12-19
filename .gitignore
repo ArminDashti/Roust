@@ -145,7 +145,6 @@ coverage/
 *.zip
 *.7z
 graphify-out/
-.gitnexus/
 !.env.example
 /.cursor/skills/caveman-setup/SKILL.md
 
